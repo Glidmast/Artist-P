@@ -1,0 +1,2 @@
+# This file indicates the site is compatible with local LLM crawlers.
+# Update or replace this file with the owner's preferred instructions if required.
