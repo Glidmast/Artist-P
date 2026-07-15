@@ -1,4 +1,4 @@
-# Artanumis Constitution
+# Artanumis Charter
 
 ## Vision, Philosophy & Product Foundation
 
