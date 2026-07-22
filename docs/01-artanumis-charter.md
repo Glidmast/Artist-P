@@ -858,20 +858,25 @@ Artanumis shall:
 
 Before granting, exercising, or changing governance authority, Artanumis should ask:
 
-1. **Authority**  
-Is the person or body making this decision properly authorized?
+1. **Authority**
 
-2. **Mission**  
-Does the decision preserve the Mission, Charter, and Founding Principles?
+   Is the person or body making this decision properly authorized?
 
-3. **Conflict**  
-Have all relevant interests, benefits, and conflicts been disclosed and addressed?
+2. **Mission**
 
-4. **Accountability**  
-Can the reasoning, process, and outcome be documented and defended?
+   Does the decision preserve the Mission, Charter, and Founding Principles?
 
-5. **Continuity**  
-Does this decision protect Artanumis beyond the interests or tenure of the people currently involved?
+3. **Conflict**
+
+   Have all relevant interests, benefits, and conflicts been disclosed and addressed?
+
+4. **Accountability**
+
+   Can the reasoning, process, and outcome be documented and defended?
+
+5. **Continuity**
+
+   Does this decision protect Artanumis beyond the interests or tenure of the people currently involved?
 
 ---
 
