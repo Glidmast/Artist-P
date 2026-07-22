@@ -36,6 +36,7 @@ Version 1.0
 	- [Measures and Conditions of Success](#chapter-ii-measures-and-conditions-of-success)
 	- [Strategic Directives](#chapter-ii-strategic-directives)
 	- [Constitutional Tests](#chapter-ii-constitutional-tests)
+- [CH-003 — Governance and Decision Authority](#ch-003)
 - [Revision History](#revision-history)
 
 ## Purpose
@@ -446,6 +447,442 @@ The following subjects are intentionally excluded from this chapter and shall be
 
 This separation is deliberate. Chapter II establishes the horizon. Later chapters will build the compass, guardrails, and machinery required to travel toward it.
 
+# CH-003
+
+## Governance and Decision Authority
+
+### Purpose of This Chapter
+
+This chapter establishes how authority is exercised within Artanumis, how major decisions are approved, how conflicts and emergencies are handled, and how the organization protects its Mission, Charter, intellectual property, identity, and long-term institutional integrity.
+
+---
+
+## Governing Principle
+
+Artanumis shall be governed through a combination of ownership rights, assigned leadership authority, documented voting procedures, and heightened protection for decisions capable of altering the organization’s essential identity or purpose.
+
+Authority shall be exercised with transparency, accountability, competence, and fidelity to the Charter.
+
+No title, ownership interest, leadership position, financial contribution, or personal relationship shall place any individual above the Mission, Founding Principles, or governing obligations of Artanumis.
+
+---
+
+## Separation of Ownership and Management Authority
+
+Artanumis recognizes that ownership authority and management authority are related but distinct.
+
+### Ownership Authority
+
+Matters affecting ownership, control, equity, or the legal existence of the company shall be decided through the voting rights assigned to owners or members under the applicable governing instruments.
+
+Unless otherwise established in the operating agreement or controlling legal documents, ownership votes may be weighted according to ownership percentage.
+
+Ownership matters include:
+
+- admission or removal of owners or members;
+- issuance, transfer, or repurchase of ownership interests;
+- mergers, acquisitions, or sale of controlling interests;
+- dissolution;
+- transfer of substantially all company assets;
+- and amendments that materially affect ownership rights.
+
+### Management Authority
+
+Operational and strategic matters shall be exercised through assigned leadership roles and the governing body.
+
+Within the governing body, each authorized voting seat shall hold one vote unless a controlling legal instrument expressly establishes another structure.
+
+Management matters may include:
+
+- annual plans and budgets;
+- executive appointments;
+- major programs and initiatives;
+- internal policies;
+- material partnerships;
+- organizational strategy;
+- and oversight of operational performance.
+
+Ownership alone shall not automatically grant unrestricted authority over every management decision.
+
+Leadership authority shall be defined by role, competence, delegation, and documented responsibility.
+
+---
+
+## The Governing Body
+
+The governing body shall consist of authorized voting participants appointed or recognized under the applicable governing documents.
+
+It may include:
+
+- the Founder;
+- owners or members;
+- executive leadership;
+- officers;
+- appointed voting directors;
+- and other qualified persons formally granted voting authority.
+
+Every authorized voting participant shall be subject to:
+
+- the Charter;
+- confidentiality obligations;
+- conflict-of-interest requirements;
+- fiduciary or comparable duties applicable to their role;
+- and documented standards of conduct.
+
+Advisers, artists, community representatives, institutional partners, and subject-matter experts may participate in deliberation without automatically receiving binding voting authority.
+
+Every voice may be heard. Binding authority must be formally granted.
+
+---
+
+## Appointed Voting Directors
+
+A non-owner may receive voting authority only through a documented appointment as an Appointed Voting Director or equivalent formally recognized role.
+
+The appointment shall state:
+
+- the person’s qualifications;
+- the purpose of the appointment;
+- the scope of authority;
+- the duration of the term;
+- any limitations on voting rights;
+- confidentiality and conflict obligations;
+- and the procedure for removal or renewal.
+
+Voting rights shall not be granted informally, temporarily assembled to influence a particular outcome, or awarded solely on the basis of personal loyalty.
+
+Merit, demonstrated alignment, sound judgment, and institutional responsibility shall guide appointment.
+
+---
+
+## Founder Authority
+
+Pascal Coulibaly, as Founder of Artanumis, shall retain heightened authority over matters capable of altering the company’s foundational identity, control, Mission, or enduring purpose while his Founder Authority remains active.
+
+Founder Authority shall not eliminate the value of consultation, deliberation, or formal voting.
+
+It shall function as an additional constitutional safeguard.
+
+The Founder may delegate operational authority without surrendering Founder Authority unless such surrender is explicit, documented, and executed through the succession or amendment process established by the governing instruments.
+
+---
+
+## Founder Reserved Matters
+
+The following matters are designated as Founder Reserved Matters:
+
+1. Amendment of the Mission, Vision, Charter, or Founding Principles.
+
+2. Change of the Artanumis name, essential identity, or principal cultural purpose.
+
+3. Sale, merger, dissolution, or transfer of control of Artanumis.
+
+4. Admission of an owner or investor whose participation could materially alter control or institutional direction.
+
+5. Sale, assignment, abandonment, or permanent transfer of core intellectual property.
+
+6. Transfer of substantially all assets or operations.
+
+7. Entry into a partnership, contract, financing arrangement, or external relationship that grants another party substantial control over Artanumis.
+
+8. Material alteration or abandonment of the organization’s commitments to cultural stewardship, artistic agency, public trust, confidentiality, or institutional integrity.
+
+9. Any action that would materially contradict the Charter while continuing to operate under the Artanumis name.
+
+10. Any other matter formally designated as reserved through the Charter or controlling governing instruments.
+
+A Founder Reserved Matter shall not be approved without:
+
+- the required vote of the authorized governing body or ownership group;
+- unanimous approval during the founding-stage governance period;
+- and the Founder’s written consent while Founder Authority remains active.
+
+Failure to obtain the required approval means the proposal does not pass.
+
+---
+
+## Voting Thresholds
+
+### Founding-Stage Standard
+
+During the founding stage, major decisions shall require unanimous approval among all eligible voters participating without disqualifying conflicts of interest.
+
+This standard applies to:
+
+- Founder Reserved Matters;
+- admission of new owners;
+- major financial commitments;
+- Charter amendments;
+- mergers, sale, or dissolution;
+- changes to the Mission or Founding Principles;
+- and other matters formally classified as major or foundational.
+
+### Ordinary Decisions
+
+Ordinary operational matters may be delegated to executives, officers, committees, or responsible leaders according to approved authority levels.
+
+Where an ordinary governing-body vote is required, the threshold shall be established by policy or governing instrument.
+
+Unless otherwise specified, ordinary decisions may be approved by a simple majority of eligible, non-conflicted voting participants.
+
+### Future Supermajority Standard
+
+As Artanumis grows, the organization may replace unanimity for designated major decisions with a supermajority threshold of 75 percent.
+
+The transition from unanimity to a 75 percent standard shall require:
+
+- unanimous approval of all then-authorized voters;
+- the Founder’s written approval while Founder Authority remains active;
+- documented reasoning explaining why unanimity is no longer operationally practical;
+- and continued protection of Founder Reserved Matters.
+
+The adoption of a supermajority standard shall not remove the Founder’s separate consent requirement while Founder Authority remains active.
+
+---
+
+## Material Financial Commitments
+
+A material financial commitment shall not be defined permanently by a fixed dollar amount in the Charter.
+
+The governing body shall establish and review financial approval thresholds according to the company’s revenue, reserves, obligations, assets, risk exposure, and stage of development.
+
+A commitment may be considered material when it:
+
+- exceeds the current approved threshold;
+- creates substantial debt or long-term obligation;
+- places significant assets or intellectual property at risk;
+- threatens reserves or operating continuity;
+- materially limits future strategic options;
+- or could impair the organization’s ability to meet existing commitments.
+
+During the founding stage, material financial commitments shall require unanimous approval and the Founder’s written consent.
+
+---
+
+## Conflicts of Interest
+
+Every voting participant, leader, employee, adviser, or representative shall disclose any actual, potential, or reasonably perceived conflict of interest connected to a matter under consideration.
+
+A conflict may exist when a person, family member, affiliated entity, business associate, or closely connected party could receive financial, professional, reputational, or personal benefit from the decision.
+
+The conflicted person shall:
+
+1. disclose the conflict promptly;
+
+2. provide sufficient information for the governing body to evaluate it;
+
+3. leave or limit participation in the discussion where appropriate;
+
+4. abstain from voting;
+
+5. avoid influencing other voters improperly;
+
+6. and permit the conflict and resulting action to be recorded.
+
+Failure to disclose a material conflict may constitute grounds for removal, disciplinary action, reconsideration of the affected decision, or other appropriate remedy.
+
+---
+
+## Emergency Authority
+
+The Founder or a formally designated executive may exercise temporary emergency authority when delay would expose Artanumis, its people, artists, data, property, artwork, finances, reputation, or legal standing to immediate and material harm.
+
+Emergency authority may be used in matters involving:
+
+- legal or regulatory deadlines;
+- physical safety;
+- cybersecurity incidents or data exposure;
+- fraud or significant financial loss;
+- urgent reputational threats;
+- preservation of company property;
+- preservation of artwork or entrusted assets;
+- and comparable immediate risks.
+
+Emergency action must be:
+
+- necessary;
+- proportionate;
+- limited to the immediate threat;
+- consistent with the Charter where possible;
+- and documented promptly.
+
+Written documentation should be completed within 48 hours when reasonably possible.
+
+The governing body shall review the emergency action within seven days, or as soon as circumstances reasonably permit.
+
+Emergency authority shall not be used to:
+
+- amend the Charter;
+- change the Mission or Founding Principles;
+- admit new owners;
+- sell or dissolve the company;
+- permanently transfer core intellectual property;
+- or approve another Founder Reserved Matter unilaterally.
+
+Emergency authority is a shield against immediate harm, not a hidden door around governance.
+
+---
+
+## Deadlock
+
+### Ordinary Matters
+
+While the Founder remains actively involved, the Founder may resolve a deadlock concerning an ordinary management or governing-body matter after reasonable deliberation has failed to produce the required result.
+
+The Founder’s determination shall be documented with the reasoning supporting the decision.
+
+### Founder Reserved Matters
+
+A deadlock concerning a Founder Reserved Matter shall not be resolved through unilateral approval.
+
+Failure to achieve the required threshold means the proposal does not pass.
+
+### After Active Founder Service
+
+When the Founder is no longer actively serving, an independent mediator may be appointed to facilitate further deliberation.
+
+The mediator may assist the parties in:
+
+- clarifying interests;
+- identifying areas of agreement;
+- evaluating alternatives;
+- and restoring a workable decision process.
+
+A mediator shall not possess binding authority unless separately appointed as an arbitrator or tie-breaker under a valid governing instrument.
+
+If an ordinary matter remains unresolved after mediation, it may proceed to a formally designated independent tie-breaker, arbitration process, or other approved mechanism.
+
+A Founder Reserved Matter that fails to obtain the required approval shall remain unapproved.
+
+---
+
+## Founder Succession
+
+Founder Authority shall remain personal to Pascal Coulibaly during his lifetime unless transferred, limited, or relinquished through a signed governing instrument.
+
+The Founder may designate a qualified successor to receive some or all Founder Authority upon a specified event, including permanent departure, incapacity, or death.
+
+Family members shall receive first consideration, but no person shall obtain Founder Authority automatically through inheritance, relation, title, or expectation alone.
+
+A successor must be:
+
+- specifically designated by the Founder;
+- legally and practically capable of serving;
+- demonstrably aligned with the Charter;
+- qualified to exercise sound institutional judgment;
+- willing to accept confidentiality and stewardship obligations;
+- and free from disqualifying conflicts.
+
+The Founder may revise or revoke a succession designation while legally capable of doing so.
+
+A successor shall receive only the authority expressly granted through the applicable governing instrument.
+
+---
+
+## Mission Stewardship Council
+
+When no qualified Founder-designated successor is available, willing, or capable of serving, the protective function of Founder Authority shall transfer to a Mission Stewardship Council.
+
+The Council shall not automatically control daily operations.
+
+Its purpose shall be limited to protecting the Mission, Charter, Founding Principles, essential identity, core intellectual property, and other Founder Reserved Matters.
+
+The Council should consist of three to five qualified members and include at least one independent member.
+
+Its structure shall provide for:
+
+- documented qualifications;
+- staggered terms where practical;
+- confidentiality duties;
+- strict conflict-of-interest rules;
+- removal for cause;
+- succession planning;
+- and continuity of institutional knowledge.
+
+Unless a controlling governing instrument establishes a higher threshold, the Council shall require approval of at least 75 percent of its eligible, non-conflicted members to exercise authority over a reserved matter.
+
+The detailed formation, appointment, powers, and limitations of the Council shall be established in the operating agreement, bylaws, succession instrument, or comparable legal documentation.
+
+---
+
+## Governance Records
+
+Material decisions shall be documented in a manner appropriate to their significance.
+
+Records may include:
+
+- the matter considered;
+- participants;
+- disclosures of conflict;
+- relevant materials reviewed;
+- vote totals;
+- abstentions and recusals;
+- final determinations;
+- conditions of approval;
+- dissenting statements where submitted;
+- and the reasoning supporting the decision.
+
+Records concerning confidential, privileged, personnel, legal, artistic, or proprietary matters shall be protected according to the organization’s confidentiality and data-governance requirements.
+
+Documentation shall support accountability without creating unnecessary public disclosure of protected information.
+
+---
+
+## Strategic Directives
+
+Artanumis shall:
+
+1. Distinguish ownership authority from management authority.
+
+2. Grant voting power only through clear and documented governance mechanisms.
+
+3. Protect Founder Reserved Matters through heightened approval requirements.
+
+4. Preserve the Founder’s constitutional role without eliminating deliberation or institutional accountability.
+
+5. Require conflicts of interest to be disclosed, recorded, and removed from binding influence.
+
+6. Use emergency authority only to prevent immediate harm and never to bypass foundational safeguards.
+
+7. Prevent deadlock from silently rewriting the Mission or Charter.
+
+8. Permit governance to evolve only through deliberate, documented, and properly authorized action.
+
+9. Require competence and alignment for succession rather than relying on inheritance alone.
+
+10. Preserve the Mission through an institutional stewardship mechanism when no qualified Founder-designated successor exists.
+
+---
+
+## Constitutional Tests
+
+Before granting, exercising, or changing governance authority, Artanumis should ask:
+
+1. **Authority**  
+Is the person or body making this decision properly authorized?
+
+2. **Mission**  
+Does the decision preserve the Mission, Charter, and Founding Principles?
+
+3. **Conflict**  
+Have all relevant interests, benefits, and conflicts been disclosed and addressed?
+
+4. **Accountability**  
+Can the reasoning, process, and outcome be documented and defended?
+
+5. **Continuity**  
+Does this decision protect Artanumis beyond the interests or tenure of the people currently involved?
+
+---
+
+## Legal Implementation Boundary
+
+This chapter establishes the approved governance principles of Artanumis.
+
+Its requirements should later be translated into the company’s operating agreement, ownership documents, board resolutions, succession instruments, intellectual-property agreements, and related legal records.
+
+Where this Charter and a legally controlling document differ, the inconsistency should be identified and corrected through qualified legal review rather than ignored.
+
 ## Revision History
 
 | Version | Date | Notes |
@@ -453,3 +890,4 @@ This separation is deliberate. Chapter II establishes the horizon. Later chapter
 | 1.0 | 2026-07-15 | Initial creation |
 | 1.1 | 2026-07-16 | Added Chapter I — Identity, Purpose & Stewardship (Codename: Foundation). Approved By: Pascal Coulibaly |
 | 1.2 | 2026-07-20 | Added CH-002: Vision (Codename: Foundation). Approved By: Pascal Coulibaly |
+| 1.3 | 2026-07-21 | Added CH-003: Governance and Decision Authority (Codename: Foundation). Approved By: Pascal Coulibaly |
