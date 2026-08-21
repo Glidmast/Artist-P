@@ -1,15 +1,13 @@
-import React from "react";
-
 const tiers = [
   {
     title: "Chalk Initiate",
     description:
-      "Early access participant invited into Artist P’s developing cultural network, private previews, and select conversations.",
+      "Early access participant invited into Artanumis’s developing cultural network, private previews, and select conversations.",
   },
   {
     title: "Chalk Mentor",
     description:
-      "A guiding voice offering critique, insight, and professional perspective to artists and creative projects within Artist P.",
+      "A guiding voice offering critique, insight, and professional perspective to artists and creative projects within Artanumis.",
   },
   {
     title: "Chalk Architect",
@@ -26,7 +24,7 @@ const tiers = [
 const functions = [
   "Guide artist development and critique",
   "Support exhibition and event direction",
-  "Connect Artist P with collectors, dealers, sponsors, and partners",
+  "Connect Artanumis with collectors, dealers, sponsors, and partners",
   "Provide cultural, commercial, and strategic insight",
   "Help identify valuable opportunities before they become obvious",
 ];
@@ -39,7 +37,7 @@ export default function SmartChalkSection() {
       <div className="relative mx-auto max-w-7xl">
         <div className="mb-16 max-w-3xl">
           <p className="mb-4 text-sm uppercase tracking-[0.35em] text-[#d4af37]">
-            Artist P Advisory Circle
+            Artanumis Advisory Circle
           </p>
 
           <h2 className="mb-6 text-5xl font-semibold tracking-tight sm:text-6xl lg:text-7xl">
@@ -47,7 +45,7 @@ export default function SmartChalkSection() {
           </h2>
 
           <p className="text-xl leading-8 text-neutral-300 sm:text-2xl">
-            The invitation-based circle shaping Artist P’s cultural and commercial
+            The invitation-based circle shaping Artanumis’s cultural and commercial
             direction.
           </p>
         </div>
@@ -59,7 +57,7 @@ export default function SmartChalkSection() {
             </h3>
 
             <p className="mb-6 leading-8 text-neutral-300">
-              Smart Chalk is Artist P’s developing advisory and cultural
+              Smart Chalk is Artanumis’s developing advisory and cultural
               intelligence circle, created for mentors, collectors, curators,
               dealers, and strategic partners who help identify value before it
               becomes obvious.
@@ -68,7 +66,7 @@ export default function SmartChalkSection() {
             <p className="leading-8 text-neutral-400">
               Members are recognized for more than affiliation. They contribute
               perspective, access, critique, and strategic direction to the
-              ecosystem Artist P is building across exhibitions, artist
+              ecosystem Artanumis is building across exhibitions, artist
               development, collector relationships, and B2B partnerships.
             </p>
 
@@ -84,7 +82,7 @@ export default function SmartChalkSection() {
                 href="/partners"
                 className="rounded-full border border-white/20 px-6 py-3 text-sm font-semibold uppercase tracking-[0.2em] text-white transition hover:border-[#d4af37] hover:text-[#d4af37]"
               >
-                Partner With Artist P
+                Partner With Artanumis
               </a>
             </div>
           </div>
@@ -105,7 +103,7 @@ export default function SmartChalkSection() {
 
             <p className="mt-8 border-t border-white/10 pt-6 text-sm leading-7 text-neutral-400">
               Smart Chalk is currently in its founding phase and will be
-              introduced alongside Artist P’s first public launch.
+              introduced alongside Artanumis’s first public launch.
             </p>
           </div>
         </div>
@@ -156,7 +154,7 @@ export default function SmartChalkSection() {
 
           <p className="mx-auto max-w-3xl leading-8 text-neutral-300">
             Entry into Smart Chalk is by invitation or review. Individuals and
-            organizations aligned with Artist P’s vision may request
+            organizations aligned with Artanumis’s vision may request
             consideration as the circle forms ahead of public launch.
           </p>
 

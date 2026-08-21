@@ -21,7 +21,6 @@ export default function Contact() {
     border: '1px solid #444',
     background: '#111',
     color: '#f3efe7',
-    outline: 'none',
     resize: 'vertical',
     fontSize: '1rem',
     boxSizing: 'border-box',
@@ -88,10 +87,10 @@ export default function Contact() {
   return (
     <>
       <Helmet>
-        <title>Contact | Artist P</title>
+        <title>Contact | Artanumis</title>
         <meta
           name="description"
-          content="Contact Artist P for artwork inquiries, collaborations, and studio services."
+          content="Contact Artanumis for artwork inquiries, cultural collaborations, and hospitality partnerships."
         />
       </Helmet>
 

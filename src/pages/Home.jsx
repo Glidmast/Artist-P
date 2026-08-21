@@ -12,16 +12,7 @@ export default function Home() {
     {
       title: 'Dance of the Minotaur',
       artist: 'Pascal Coulibaly',
-      medium: 'Acrylic + pastel on BFK paper',
-      size: 'Available upon request',
       note: 'A dynamic study of myth, movement, and cultural memory.',
-    },
-    {
-      title: 'Untitled Study I',
-      artist: 'Studio Coulibaly',
-      medium: 'Mixed media',
-      size: 'Available upon request',
-      note: 'A developing work exploring rhythm, ancestry, and visual structure.',
     },
   ];
 
@@ -30,11 +21,6 @@ export default function Home() {
       name: 'Pascal Coulibaly',
       role: 'Founder / Artist',
       bio: 'A West African-born artist working through painting, mixed media, performance, and cultural memory. His practice explores presence, transformation, identity, and the spiritual force carried by visual language.',
-    },
-    {
-      name: 'Studio Coulibaly',
-      role: 'Founder’s Studio',
-      bio: 'The personal studio branch of Artist P, presenting works, studies, and evolving projects rooted in reflection, heritage, and refined visual storytelling.',
     },
   ];
 
@@ -49,58 +35,30 @@ export default function Home() {
       }}
     >
       <Helmet>
-        <title>Artist P | Where culture meets curation</title>
+        <title>Artanumis | Where culture meets curation</title>
         <meta
           name="description"
-          content="Artist P presents contemporary art, studio practice, and curated collector experiences with clarity and intention."
+          content="Artanumis presents contemporary art, cultural curation, collector experiences, and hospitality partnerships."
         />
         <script type="application/ld+json">
           {`{
             "@context": "https://schema.org",
             "@type": "WebSite",
-            "name": "Artist P",
-            "url": "https://example.com",
-            "description": "A refined preview site for contemporary art practice, collector inquiry, and creative partnership exploration."
+            "name": "Artanumis",
+            "url": "https://artanumis.com",
+            "description": "Contemporary art, cultural curation, collector experiences, and hospitality partnerships."
           }`}
         </script>
       </Helmet>
 
-      <nav
-        style={{
-          maxWidth: '1180px',
-          margin: '0 auto',
-          padding: '28px 24px',
-          display: 'flex',
-          justifyContent: 'space-between',
-          alignItems: 'center',
-          gap: '18px',
-        }}
-      >
-        <strong style={{ letterSpacing: '0.12em' }}>ARTIST P</strong>
-
-        <div
-          style={{
-            display: 'flex',
-            gap: '18px',
-            flexWrap: 'wrap',
-            fontSize: '14px',
-          }}
-        >
-          <a href="#gallery" style={linkStyle}>Gallery</a>
-          <a href="#artists" style={linkStyle}>Artists</a>
-          <a href="#collectors" style={linkStyle}>Collectors</a>
-          <a href="#contact" style={linkStyle}>Contact</a>
-        </div>
-      </nav>
-
       <section style={heroStyle}>
         <div>
-          <p style={eyebrowStyle}>Artist P</p>
+          <p style={eyebrowStyle}>Artanumis</p>
           <h1 style={heroTitleStyle}>Where culture meets curation.</h1>
           <p style={bodyTextStyle}>
-            A refined art platform and production brand for culturally rooted
-            works, collector experiences, hospitality partnerships, and future
-            commerce.
+            Artanumis brings together contemporary art, cultural curation, and
+            creative partnerships through thoughtful exhibitions, collector
+            experiences, and hospitality collaborations.
           </p>
 
           <div style={{ display: 'flex', gap: '14px', flexWrap: 'wrap' }}>
@@ -110,11 +68,11 @@ export default function Home() {
         </div>
 
         <div style={heroCardStyle}>
-          <p style={eyebrowStyle}>Launch Preview</p>
+          <p style={eyebrowStyle}>Cultural Curation</p>
           <h2 style={cardTitleStyle}>Built for elegant discovery.</h2>
           <p style={mutedTextStyle}>
-            Artist P is being shaped as a premium front door for artists,
-            collectors, cultural partners, and hospitality spaces.
+            Artanumis connects artists, collectors, cultural partners, and
+            hospitality spaces through thoughtful creative experiences.
           </p>
         </div>
       </section>
@@ -129,17 +87,13 @@ export default function Home() {
         <div style={gridStyle}>
           {artworks.map((work) => (
             <article key={work.title} style={artCardStyle}>
-              <div style={imagePlaceholderStyle}>
-                <span>Artwork Image</span>
-              </div>
-
               <h3 style={itemTitleStyle}>{work.title}</h3>
               <p style={mutedTextStyle}>{work.artist}</p>
-              <p style={smallTextStyle}>{work.medium}</p>
-              <p style={smallTextStyle}>{work.size}</p>
+              {work.medium && <p style={smallTextStyle}>{work.medium}</p>}
+              {work.size && <p style={smallTextStyle}>{work.size}</p>}
 
               <div style={chalkBoxStyle}>
-                <strong>Smart Chalk</strong>
+                <strong>About the work</strong>
                 <p style={smallTextStyle}>{work.note}</p>
               </div>
 
@@ -174,7 +128,7 @@ export default function Home() {
           <p style={eyebrowStyle}>For Collectors</p>
           <h2 style={sectionTitleStyle}>Collect with context, not confusion.</h2>
           <p style={bodyTextStyle}>
-            Artist P is designed to make collecting feel considered, personal,
+            Artanumis makes collecting feel considered, personal,
             and culturally meaningful. Every featured work should carry clarity:
             artist, medium, story, availability, and inquiry path.
           </p>
@@ -187,25 +141,20 @@ export default function Home() {
           <h2 style={sectionTitleStyle}>Start the conversation.</h2>
           <p style={bodyTextStyle}>
             For artwork inquiries, artist consideration, hospitality
-            partnerships, or collector previews, contact Artist P directly.
+            partnerships, or collector previews, contact Artanumis directly.
           </p>
 
           <a
-            href="mailto:coulibalypascal505@gmail.com?subject=Artist P Inquiry"
+            href="mailto:coulibalypascal505@gmail.com?subject=Artanumis Inquiry"
             style={primaryButtonStyle}
           >
-            Email Artist P
+            Email Artanumis
           </a>
         </div>
       </section>
     </main>
   );
 }
-
-const linkStyle = {
-  color: "rgba(247,241,229,0.78)",
-  textDecoration: "none",
-};
 
 const eyebrowStyle = {
   color: "#d4af37",
@@ -326,19 +275,6 @@ const artistCardStyle = {
   borderRadius: "28px",
   padding: "28px",
   background: "rgba(255,255,255,0.045)",
-};
-
-const imagePlaceholderStyle = {
-  height: "280px",
-  borderRadius: "22px",
-  background:
-    "linear-gradient(135deg, rgba(212,175,55,0.18), rgba(247,241,229,0.08))",
-  border: "1px solid rgba(247,241,229,0.12)",
-  display: "flex",
-  alignItems: "center",
-  justifyContent: "center",
-  color: "rgba(247,241,229,0.5)",
-  marginBottom: "20px",
 };
 
 const itemTitleStyle = {

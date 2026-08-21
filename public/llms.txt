@@ -1,2 +1,9 @@
-# This file indicates the site is compatible with local LLM crawlers.
-# Update or replace this file with the owner's preferred instructions if required.
+# Artanumis
+
+> Contemporary art, cultural curation, collector experiences, and hospitality partnerships.
+
+- Website: https://artanumis.com
+- Gallery: https://artanumis.com/gallery
+- Artists: https://artanumis.com/artists
+- Partnerships: https://artanumis.com/partners
+- Contact: https://artanumis.com/contact

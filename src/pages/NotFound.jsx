@@ -5,10 +5,10 @@ export default function NotFound() {
   return (
     <>
       <Helmet>
-        <title>Page Not Found | Artist P</title>
+        <title>Page Not Found | Artanumis</title>
         <meta
           name="description"
-          content="The requested page could not be found. Return to Artist P home or explore available content."
+          content="The requested page could not be found. Return to Artanumis home or explore available content."
         />
       </Helmet>
 

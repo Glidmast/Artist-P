@@ -4,16 +4,16 @@ export default function StudioS() {
   return (
     <>
       <Helmet>
-        <title>Studio S | Artist P</title>
+        <title>Founder’s Studio | Artanumis</title>
         <meta
           name="description"
-          content="Enter Studio S, the founder's studio space within Artist P."
+          content="Explore the founder’s studio and artistic practice within Artanumis."
         />
       </Helmet>
 
       <section className="page-section">
         <div className="page-wrap" style={{ maxWidth: '760px' }}>
-          <p className="eyebrow">Studio S</p>
+          <p className="eyebrow">Founder’s Studio</p>
           <h1 style={{ fontSize: 'clamp(2.2rem, 5vw, 4rem)', marginBottom: '1rem' }}>
             The founder’s studio
           </h1>
@@ -24,12 +24,12 @@ export default function StudioS() {
 
           <div className="simple-card">
             <p className="page-copy">
-              Studio S can hold your artist bio, manifesto, selected works,
-              process notes, and collector-facing writing.
+              The founder’s studio brings together selected works, artistic
+              process, and collector-facing conversations.
             </p>
             <p className="page-copy">
-              This is where your own practice breathes inside Artist P without
-              dissolving into the larger platform.
+              Pascal Coulibaly’s personal artistic practice remains distinct
+              within the wider Artanumis platform.
             </p>
           </div>
         </div>

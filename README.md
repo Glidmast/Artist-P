@@ -1,6 +1,6 @@
-# Artist P (Artanumis Project)
+# Artanumis
 
-This repository contains the Artist P preview site, a React + Vite frontend for the Artanumis project. The repository name remains `Artist-P` for compatibility with its origin, while the website and project are presented under the Artanumis identity.
+This repository contains the Artanumis website, a React + Vite frontend for contemporary art, cultural curation, collector experiences, and hospitality partnerships. The repository name remains `Artist-P` for compatibility with its origin; the public-facing brand is Artanumis and the production domain is `https://artanumis.com`.
 
 ## Available Scripts
 
@@ -23,13 +23,14 @@ This repository contains the Artist P preview site, a React + Vite frontend for 
 
 - `public/robots.txt` — Search engine crawler instructions.
 - `public/sitemap.xml` — Static sitemap of site routes.
-- `public/llms.txt` — Placeholder file for local LLM crawler conventions.
+- `public/llms.txt` — Discovery guidance for automated readers.
 
 ## Notes
 
 - The app uses React Router for client-side routing.
 - Netlify SPA routing is configured in `netlify.toml`.
 - The contact form includes a Netlify Forms declaration and honeypot field.
-- The privacy policy page is intentionally marked as draft and requires legal review.
+- The privacy notice requires owner approval and attorney review before public launch.
 - No payment integration is enabled.
-- `public/robots.txt`, `public/sitemap.xml`, and `public/llms.txt` are placeholders and should be updated once the production domain is finalized.
+- `public/robots.txt` and `public/sitemap.xml` use the production domain `https://artanumis.com`.
+- Enable Netlify form detection and verify a live inquiry before public launch.

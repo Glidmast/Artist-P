@@ -4,29 +4,19 @@ export default function Gallery() {
   const works = [
     {
       title: 'The Observer',
-      year: '2025',
       medium: 'Acrylic on primed canvas',
       size: '24 × 30 in',
     },
     {
-      title: 'Threshold Study I',
-      year: '2025',
-      medium: 'Ink and acrylic',
-      size: '18 × 24 in',
-    },
-    {
-      title: 'Dreaming Without Want',
-      year: '2026',
-      medium: 'Mixed media',
-      size: '30 × 40 in',
+      title: 'Dance of the Minotaur',
     },
   ]
 
   return (
     <>
       <Helmet>
-        <title>Gallery | Artist P</title>
-        <meta name="description" content="Explore curated works featured by Artist P." />
+        <title>Gallery | Artanumis</title>
+        <meta name="description" content="Explore curated works featured by Artanumis." />
       </Helmet>
 
       <section className="page-section">
@@ -36,8 +26,7 @@ export default function Gallery() {
             Selected works
           </h1>
           <p className="page-copy">
-            A provisional gallery layout for featured pieces. These will later come
-            from your CMS.
+            Selected works by Pascal Coulibaly, available for collector inquiry.
           </p>
 
           <div
@@ -54,19 +43,16 @@ export default function Gallery() {
                 className="simple-card"
                 style={{ marginTop: 0 }}
               >
-                <div
-                  style={{
-                    minHeight: '260px',
-                    borderRadius: '18px',
-                    background: 'linear-gradient(145deg, #2b241d, #16120f)',
-                    border: '1px solid rgba(255,255,255,0.06)',
-                    marginBottom: '1rem',
-                  }}
-                />
                 <h3 style={{ marginBottom: '0.45rem' }}>{work.title}</h3>
-                <p className="page-copy">{work.year}</p>
-                <p className="page-copy">{work.medium}</p>
-                <p className="page-copy">{work.size}</p>
+                <p className="page-copy">Pascal Coulibaly</p>
+                {work.medium && <p className="page-copy">{work.medium}</p>}
+                {work.size && <p className="page-copy">{work.size}</p>}
+                <a
+                  className="button button-primary"
+                  href={`mailto:coulibalypascal505@gmail.com?subject=Artwork Inquiry: ${work.title}`}
+                >
+                  Inquire
+                </a>
               </article>
             ))}
           </div>

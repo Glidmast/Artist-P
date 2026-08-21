@@ -4,9 +4,8 @@ const navItems = [
   { label: 'Home', path: '/' },
   { label: 'Gallery', path: '/gallery' },
   { label: 'Artists', path: '/artists' },
-  { label: 'Smart Chalk', path: '/smart-chalk' },
-  { label: 'Studio S', path: '/studio-s' },
   { label: 'About', path: '/about' },
+  { label: 'Partners', path: '/partners' },
   { label: 'Contact', path: '/contact' },
 ]
 
@@ -49,7 +48,7 @@ export default function Header() {
               fontSize: '1.35rem',
             }}
           >
-            Artist P
+            Artanumis
           </span>
           <span
             style={{
@@ -61,7 +60,7 @@ export default function Header() {
           </span>
         </Link>
 
-        <nav style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
+        <nav aria-label="Main navigation" style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
           {navItems.map((item) => (
             <NavLink
               key={item.path}

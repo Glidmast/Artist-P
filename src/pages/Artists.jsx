@@ -4,10 +4,10 @@ export default function Artists() {
   return (
     <>
       <Helmet>
-        <title>Artists | Artist P</title>
+        <title>Artists | Artanumis</title>
         <meta
           name="description"
-          content="Discover featured artists, bios, and curated artistic voices on Artist P."
+          content="Discover the artistic practice of Artanumis founder Pascal Coulibaly."
         />
       </Helmet>
 
@@ -18,8 +18,7 @@ export default function Artists() {
             Voices carried through form
           </h1>
           <p className="page-copy">
-            This page will hold featured artist bios, statements, and links into
-            artist-specific works.
+            Meet the founding artist behind Artanumis.
           </p>
 
           <div
@@ -31,16 +30,10 @@ export default function Artists() {
             }}
           >
             <div className="simple-card" style={{ marginTop: 0 }}>
-              <h3>Featured Artist One</h3>
+              <h3>Pascal Coulibaly</h3>
               <p className="page-copy">
-                Bio, statement, and selected works will appear here.
-              </p>
-            </div>
-
-            <div className="simple-card" style={{ marginTop: 0 }}>
-              <h3>Featured Artist Two</h3>
-              <p className="page-copy">
-                A future profile space for curated presentation.
+                A West African-born artist whose practice explores presence,
+                transformation, identity, and cultural memory.
               </p>
             </div>
           </div>

@@ -38,6 +38,14 @@ a {
   text-decoration: none;
 }
 
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--gold-soft);
+  outline-offset: 3px;
+}
+
 .page-section {
   padding: 4rem 2rem;
 }
@@ -131,19 +139,6 @@ h1 {
   border-radius: 24px;
 }
 
-.art-placeholder {
-  min-height: 400px;
-  width: 100%;
-  border-radius: 18px;
-  display: grid;
-  place-items: center;
-  color: var(--gold-soft);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  background: linear-gradient(145deg, #2b241d, #16120f);
-  border: 1px solid rgba(255, 255, 255, 0.06);
-}
-
 .simple-card {
   margin-top: 2rem;
   background: rgba(255, 255, 255, 0.03);
@@ -153,6 +148,14 @@ h1 {
 }
 
 @media (max-width: 900px) {
+  .page-section {
+    padding: 3rem 1rem;
+  }
+
+  .page-wrap {
+    width: 100%;
+  }
+
   .hero-wrap {
     grid-template-columns: 1fr;
   }
@@ -165,7 +168,4 @@ h1 {
     min-height: 300px;
   }
 
-  .art-placeholder {
-    min-height: 260px;
-  }
 }

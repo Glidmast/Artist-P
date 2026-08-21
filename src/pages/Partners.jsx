@@ -5,10 +5,10 @@ export default function Partners() {
   return (
     <>
       <Helmet>
-        <title>Partners | Artist P</title>
+        <title>Partners | Artanumis</title>
         <meta
           name="description"
-          content="Partner with Artist P for collector connections, curatorial collaboration, and cultural production."
+          content="Partner with Artanumis for exhibitions, cultural curation, and hospitality collaborations."
         />
       </Helmet>
 
@@ -19,15 +19,16 @@ export default function Partners() {
             Partnership inquiries
           </h1>
           <p className="page-copy">
-            Artist P works with collectors, curators, hospitality operators, and
-            cultural partners to shape thoughtful presentations and collaborative
-            experiences.
+            Artanumis collaborates with hotels, hospitality groups, cultural
+            organizations, collectors, and creative partners to develop exhibitions,
+            curated environments, and experiences grounded in artistic integrity and
+            local cultural connection.
           </p>
 
           <div className="simple-card">
             <p className="page-copy">
-              This page is intentionally provisional. Final partner offerings,
-              benefits, and terms are pending business direction.
+              Partnership opportunities are tailored to each setting and begin
+              with a direct conversation.
             </p>
             <p className="page-copy">
               For partnership inquiries, please use the contact form or send a
