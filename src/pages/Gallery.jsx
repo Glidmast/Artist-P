@@ -49,7 +49,7 @@ export default function Gallery() {
                 {work.size && <p className="page-copy">{work.size}</p>}
                 <a
                   className="button button-primary"
-                  href={`mailto:coulibalypascal505@gmail.com?subject=Artwork Inquiry: ${work.title}`}
+                  href={`mailto:reachartanumis@outlook.com?subject=Artwork Inquiry: ${work.title}`}
                 >
                   Inquire
                 </a>

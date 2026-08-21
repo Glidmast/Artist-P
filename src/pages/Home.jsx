@@ -98,7 +98,7 @@ export default function Home() {
               </div>
 
               <a
-                href={`mailto:coulibalypascal505@gmail.com?subject=Artwork Inquiry: ${work.title}`}
+                href={`mailto:reachartanumis@outlook.com?subject=Artwork Inquiry: ${work.title}`}
                 style={primaryButtonStyle}
               >
                 Inquire
@@ -145,7 +145,7 @@ export default function Home() {
           </p>
 
           <a
-            href="mailto:coulibalypascal505@gmail.com?subject=Artanumis Inquiry"
+            href="mailto:reachartanumis@outlook.com?subject=Artanumis Inquiry"
             style={primaryButtonStyle}
           >
             Email Artanumis

@@ -89,8 +89,8 @@ export default function PrivacyPolicy() {
             <h2>Contact</h2>
             <p className="page-copy">
               For privacy-related questions or requests, contact Artanumis at{' '}
-              <a href="mailto:coulibalypascal505@gmail.com">
-                coulibalypascal505@gmail.com
+              <a href="mailto:reachartanumis@outlook.com">
+                reachartanumis@outlook.com
               </a>.
             </p>
             <p className="page-copy">
