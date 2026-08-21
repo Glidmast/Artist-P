@@ -20,7 +20,7 @@ export default function Home() {
     {
       name: 'Pascal Coulibaly',
       role: 'Founder / Artist',
-      bio: 'A West African-born artist working through painting, mixed media, performance, and cultural memory. His practice explores presence, transformation, identity, and the spiritual force carried by visual language.',
+      bio: 'Born in Burkina Faso, Pascal Coulibaly is an artist whose immigrant journey to the United States shapes a practice rooted in identity, memory, and belonging. Returning to Burkina Faso after 13 years renewed his connection to his heritage and sharpened his artistic vision. Working primarily through painting and exploring mixed media, he creates visual stories that bridge cultures and invite reflection on presence, transformation, and human connection.',
     },
   ];
 
