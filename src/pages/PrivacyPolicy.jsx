@@ -18,7 +18,7 @@ export default function PrivacyPolicy() {
           <h1 style={{ fontSize: 'clamp(2.2rem, 5vw, 4rem)', marginBottom: '1rem' }}>
             Artanumis privacy notice
           </h1>
-          <p className="page-copy">Last updated: August 21, 2026</p>
+          <p className="page-copy">Last updated: August 22, 2026</p>
           <p className="page-copy">
             Artanumis respects your privacy and uses personal information submitted
             through this website to respond to inquiries and manage related
@@ -29,8 +29,8 @@ export default function PrivacyPolicy() {
             <h2>Information you provide</h2>
             <p className="page-copy">
               When you use our contact form, we collect the information you choose
-              to submit, which may include your name, email address, message, and
-              confirmation that you have reviewed this privacy notice.
+              to submit, which may include your name, email address, inquiry type,
+              message, and confirmation that you have reviewed this privacy notice.
             </p>
 
             <h2>How we use your information</h2>

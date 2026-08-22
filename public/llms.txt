@@ -4,6 +4,6 @@
 
 - Website: https://artanumis.com
 - Gallery: https://artanumis.com/gallery
-- Artists: https://artanumis.com/artists
+- Artist: https://artanumis.com/artists
 - Partnerships: https://artanumis.com/partners
 - Contact: https://artanumis.com/contact

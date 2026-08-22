@@ -3,7 +3,7 @@ import { NavLink, Link } from 'react-router-dom'
 const navItems = [
   { label: 'Home', path: '/' },
   { label: 'Gallery', path: '/gallery' },
-  { label: 'Artists', path: '/artists' },
+  { label: 'Artist', path: '/artists' },
   { label: 'About', path: '/about' },
   { label: 'Partners', path: '/partners' },
   { label: 'Contact', path: '/contact' },

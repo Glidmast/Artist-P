@@ -15,17 +15,19 @@ export default function About() {
         <div className="page-wrap" style={{ maxWidth: '760px' }}>
           <p className="eyebrow">About Artanumis</p>
           <h1 style={{ fontSize: 'clamp(2.2rem, 5vw, 4rem)', marginBottom: '1rem' }}>
-            A platform for cultural elegance
+            Contemporary art with cultural purpose
           </h1>
           <p className="page-copy">
-            Artanumis exists to present contemporary art with clarity, reverence, and
-            a global sensibility.
+            Artanumis connects original artwork, cultural storytelling, and
+            thoughtful experiences for collectors, hospitality spaces, and
+            communities.
           </p>
 
           <div className="simple-card">
             <p className="page-copy">
-              The platform is designed to connect artists, stories, and collectors
-              through an experience that feels refined, spiritual, and enduring.
+              Founded by artist Pascal Coulibaly, Artanumis brings an artist-led
+              perspective to exhibitions, artwork placement, and cultural
+              gatherings grounded in human connection.
             </p>
           </div>
         </div>

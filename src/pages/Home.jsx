@@ -1,4 +1,5 @@
 import { Helmet } from 'react-helmet-async'
+import { Link } from 'react-router-dom'
 
 export default function Home() {
   const artworks = [
@@ -38,7 +39,7 @@ export default function Home() {
         <title>Artanumis | Where culture meets curation</title>
         <meta
           name="description"
-          content="Artanumis presents contemporary art, cultural curation, collector experiences, and hospitality partnerships."
+          content="Discover original artwork, curated exhibitions, and cultural programming for collectors and hospitality spaces."
         />
         <script type="application/ld+json">
           {`{
@@ -46,7 +47,7 @@ export default function Home() {
             "@type": "WebSite",
             "name": "Artanumis",
             "url": "https://artanumis.com",
-            "description": "Contemporary art, cultural curation, collector experiences, and hospitality partnerships."
+            "description": "Original artwork, curated exhibitions, and cultural programming for collectors and hospitality spaces."
           }`}
         </script>
       </Helmet>
@@ -56,23 +57,22 @@ export default function Home() {
           <p style={eyebrowStyle}>Artanumis</p>
           <h1 style={heroTitleStyle}>Where culture meets curation.</h1>
           <p style={bodyTextStyle}>
-            Artanumis brings together contemporary art, cultural curation, and
-            creative partnerships through thoughtful exhibitions, collector
-            experiences, and hospitality collaborations.
+            Original artwork, curated exhibitions, and cultural experiences for
+            collectors, hospitality spaces, and communities.
           </p>
 
           <div style={{ display: 'flex', gap: '14px', flexWrap: 'wrap' }}>
-            <a href="#gallery" style={primaryButtonStyle}>View Works</a>
-            <a href="#contact" style={secondaryButtonStyle}>Inquire</a>
+            <Link to="/gallery" style={primaryButtonStyle}>Explore Artwork</Link>
+            <Link to="/partners" style={secondaryButtonStyle}>Hospitality Partnerships</Link>
           </div>
         </div>
 
         <div style={heroCardStyle}>
-          <p style={eyebrowStyle}>Cultural Curation</p>
-          <h2 style={cardTitleStyle}>Built for elegant discovery.</h2>
+          <p style={eyebrowStyle}>Art for the spaces people remember</p>
+          <h2 style={cardTitleStyle}>Original work. Thoughtful placement.</h2>
           <p style={mutedTextStyle}>
-            Artanumis connects artists, collectors, cultural partners, and
-            hospitality spaces through thoughtful creative experiences.
+            From collector inquiries to artist-led gatherings, each experience
+            begins with the work, the people, and the place.
           </p>
         </div>
       </section>
@@ -81,7 +81,7 @@ export default function Home() {
         <p style={eyebrowStyle}>Gallery</p>
         <h2 style={sectionTitleStyle}>Featured Works</h2>
         <p style={bodyTextStyle}>
-          A focused preview of works available for collector inquiry.
+          Original works by Pascal Coulibaly, with direct access to the artist.
         </p>
 
         <div style={gridStyle}>
@@ -97,19 +97,19 @@ export default function Home() {
                 <p style={smallTextStyle}>{work.note}</p>
               </div>
 
-              <a
-                href={`mailto:reachartanumis@outlook.com?subject=Artwork Inquiry: ${work.title}`}
+              <Link
+                to={`/contact?type=artwork&work=${encodeURIComponent(work.title)}`}
                 style={primaryButtonStyle}
               >
-                Inquire
-              </a>
+                Inquire About This Work
+              </Link>
             </article>
           ))}
         </div>
       </section>
 
       <section id="artists" style={sectionStyle}>
-        <p style={eyebrowStyle}>Artists</p>
+        <p style={eyebrowStyle}>Artist</p>
         <h2 style={sectionTitleStyle}>Founding Voice</h2>
 
         <div style={gridStyle}>
@@ -126,13 +126,41 @@ export default function Home() {
       <section id="collectors" style={sectionStyle}>
         <div style={wideCardStyle}>
           <p style={eyebrowStyle}>For Collectors</p>
-          <h2 style={sectionTitleStyle}>Collect with context, not confusion.</h2>
+          <h2 style={sectionTitleStyle}>Discover original work with a direct connection to the artist.</h2>
           <p style={bodyTextStyle}>
-            Artanumis makes collecting feel considered, personal,
-            and culturally meaningful. Every featured work should carry clarity:
-            artist, medium, story, availability, and inquiry path.
+            Learn the story behind each work, review its confirmed details,
+            and begin a personal conversation about acquisition.
           </p>
+          <Link to="/contact?type=artwork" style={primaryButtonStyle}>
+            Discuss an Artwork
+          </Link>
         </div>
+      </section>
+
+      <section id="hospitality" style={sectionStyle}>
+        <div style={wideCardStyle}>
+          <p style={eyebrowStyle}>For Hospitality Partners</p>
+          <h2 style={sectionTitleStyle}>Bring local art into guest-facing spaces.</h2>
+          <p style={bodyTextStyle}>
+            Curated artwork installations, artist-led events, and cultural
+            programming shaped around the character of each setting.
+          </p>
+          <Link to="/partners" style={primaryButtonStyle}>
+            Explore Partnership Opportunities
+          </Link>
+        </div>
+      </section>
+
+      <section id="projects" style={sectionStyle}>
+        <p style={eyebrowStyle}>Selected Project</p>
+        <h2 style={sectionTitleStyle}>Threshold</h2>
+        <p style={bodyTextStyle}>
+          A contemporary art and cultural gathering in downtown Gainesville,
+          bringing together original work, local artists, and community.
+        </p>
+        <Link to="/contact?type=collaboration" style={secondaryButtonStyle}>
+          Discuss a Cultural Collaboration
+        </Link>
       </section>
 
       <section id="contact" style={sectionStyle}>
@@ -140,16 +168,16 @@ export default function Home() {
           <p style={eyebrowStyle}>Contact</p>
           <h2 style={sectionTitleStyle}>Start the conversation.</h2>
           <p style={bodyTextStyle}>
-            For artwork inquiries, artist consideration, hospitality
-            partnerships, or collector previews, contact Artanumis directly.
+            Whether you are considering an artwork, a hospitality partnership,
+            or a cultural collaboration, begin with a direct inquiry.
           </p>
 
-          <a
-            href="mailto:reachartanumis@outlook.com?subject=Artanumis Inquiry"
+          <Link
+            to="/contact"
             style={primaryButtonStyle}
           >
-            Email Artanumis
-          </a>
+            Contact Artanumis
+          </Link>
         </div>
       </section>
     </main>

@@ -1,4 +1,5 @@
 import { Helmet } from 'react-helmet-async'
+import { Link } from 'react-router-dom'
 
 export default function Gallery() {
   const works = [
@@ -26,7 +27,8 @@ export default function Gallery() {
             Selected works
           </h1>
           <p className="page-copy">
-            Selected works by Pascal Coulibaly, available for collector inquiry.
+            Original works by Pascal Coulibaly. Inquire directly about artwork
+            details and availability.
           </p>
 
           <div
@@ -47,12 +49,12 @@ export default function Gallery() {
                 <p className="page-copy">Pascal Coulibaly</p>
                 {work.medium && <p className="page-copy">{work.medium}</p>}
                 {work.size && <p className="page-copy">{work.size}</p>}
-                <a
+                <Link
                   className="button button-primary"
-                  href={`mailto:reachartanumis@outlook.com?subject=Artwork Inquiry: ${work.title}`}
+                  to={`/contact?type=artwork&work=${encodeURIComponent(work.title)}`}
                 >
-                  Inquire
-                </a>
+                  Inquire About This Work
+                </Link>
               </article>
             ))}
           </div>

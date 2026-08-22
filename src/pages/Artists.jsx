@@ -4,7 +4,7 @@ export default function Artists() {
   return (
     <>
       <Helmet>
-        <title>Artists | Artanumis</title>
+        <title>Artist | Artanumis</title>
         <meta
           name="description"
           content="Discover the artistic practice of Artanumis founder Pascal Coulibaly."
@@ -13,9 +13,9 @@ export default function Artists() {
 
       <section className="page-section">
         <div className="page-wrap">
-          <p className="eyebrow">Artists</p>
+          <p className="eyebrow">Artist</p>
           <h1 style={{ fontSize: 'clamp(2.2rem, 5vw, 4rem)', marginBottom: '1rem' }}>
-            Voices carried through form
+            The founding artist
           </h1>
           <p className="page-copy">
             Meet the founding artist behind Artanumis.

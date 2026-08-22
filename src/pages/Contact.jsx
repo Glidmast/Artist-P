@@ -4,10 +4,18 @@ import { useSearchParams, Link } from 'react-router-dom'
 
 export default function Contact() {
   const [searchParams] = useSearchParams()
+  const requestedType = searchParams.get('type')
+  const selectedWork = searchParams.get('work')
+  const initialInquiryType = requestedType === 'hospitality'
+    ? 'Hospitality partnership'
+    : requestedType === 'collaboration'
+      ? 'Cultural collaboration'
+      : 'Artwork inquiry'
   const [formState, setFormState] = useState({
     name: '',
     email: '',
-    message: '',
+    inquiryType: initialInquiryType,
+    message: selectedWork ? `I would like to inquire about ${selectedWork}.` : '',
     consent: false,
   })
   const [status, setStatus] = useState('idle')
@@ -34,7 +42,7 @@ export default function Contact() {
   const showStatus = success ? 'success' : failure ? 'error' : status
 
   /**
-   * @param {import('react').ChangeEvent<HTMLInputElement | HTMLTextAreaElement>} event
+   * @param {import('react').ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>} event
    */
   function handleChange(event) {
     const { name, value, type } = event.target
@@ -101,7 +109,8 @@ export default function Contact() {
             Begin a conversation
           </h1>
           <p className="page-copy">
-            For acquisitions, collaborations, and curatorial inquiries.
+            Tell us whether you are interested in an artwork, a hospitality
+            partnership, or a cultural collaboration.
           </p>
 
           <div className="simple-card">
@@ -137,6 +146,19 @@ export default function Contact() {
                 onChange={handleChange}
                 style={fieldStyle}
               />
+
+              <label htmlFor="inquiryType">Inquiry type</label>
+              <select
+                id="inquiryType"
+                name="inquiryType"
+                value={formState.inquiryType}
+                onChange={handleChange}
+                style={fieldStyle}
+              >
+                <option value="Artwork inquiry">Artwork inquiry</option>
+                <option value="Hospitality partnership">Hospitality partnership</option>
+                <option value="Cultural collaboration">Cultural collaboration</option>
+              </select>
 
               <label htmlFor="message">Message</label>
               <textarea
