@@ -1,30 +1,8 @@
 import { Helmet } from 'react-helmet-async'
 import { Link } from 'react-router-dom'
+import { artworks, featuredProject, founder } from '../content/siteContent'
 
 export default function Home() {
-  const artworks = [
-    {
-      title: 'The Observer',
-      artist: 'Pascal Coulibaly',
-      medium: 'Acrylic on primed canvas',
-      size: '24 x 30 in',
-      note: 'A work centered on presence, witnessing, and the quiet power of attention.',
-    },
-    {
-      title: 'Dance of the Minotaur',
-      artist: 'Pascal Coulibaly',
-      note: 'A dynamic study of myth, movement, and cultural memory.',
-    },
-  ];
-
-  const artists = [
-    {
-      name: 'Pascal Coulibaly',
-      role: 'Founder / Artist',
-      bio: 'Born in Burkina Faso, Pascal Coulibaly is an artist whose immigrant journey to the United States shapes a practice rooted in identity, memory, and belonging. Returning to Burkina Faso after 13 years renewed his connection to his heritage and sharpened his artistic vision. Working primarily through painting and exploring mixed media, he creates visual stories that bridge cultures and invite reflection on presence, transformation, and human connection.',
-    },
-  ];
-
   return (
     <main
       style={{
@@ -41,13 +19,28 @@ export default function Home() {
           name="description"
           content="Discover original artwork, curated exhibitions, and cultural programming for collectors and hospitality spaces."
         />
+        <link rel="canonical" href="https://artanumis.com/" />
         <script type="application/ld+json">
           {`{
             "@context": "https://schema.org",
-            "@type": "WebSite",
-            "name": "Artanumis",
-            "url": "https://artanumis.com",
-            "description": "Original artwork, curated exhibitions, and cultural programming for collectors and hospitality spaces."
+            "@graph": [
+              {
+                "@type": "WebSite",
+                "name": "Artanumis",
+                "url": "https://artanumis.com",
+                "description": "Original artwork, curated exhibitions, and cultural programming for collectors and hospitality spaces."
+              },
+              {
+                "@type": "Organization",
+                "name": "Artanumis",
+                "url": "https://artanumis.com",
+                "email": "reachartanumis@outlook.com",
+                "founder": {
+                  "@type": "Person",
+                  "name": "Pascal Coulibaly"
+                }
+              }
+            ]
           }`}
         </script>
       </Helmet>
@@ -94,7 +87,7 @@ export default function Home() {
 
               <div style={chalkBoxStyle}>
                 <strong>About the work</strong>
-                <p style={smallTextStyle}>{work.note}</p>
+                <p style={smallTextStyle}>{work.description}</p>
               </div>
 
               <Link
@@ -113,13 +106,14 @@ export default function Home() {
         <h2 style={sectionTitleStyle}>Founding Voice</h2>
 
         <div style={gridStyle}>
-          {artists.map((artist) => (
-            <article key={artist.name} style={artistCardStyle}>
-              <p style={eyebrowStyle}>{artist.role}</p>
-              <h3 style={itemTitleStyle}>{artist.name}</h3>
-              <p style={mutedTextStyle}>{artist.bio}</p>
-            </article>
-          ))}
+          <article style={artistCardStyle}>
+            <p style={eyebrowStyle}>{founder.role}</p>
+            <h3 style={itemTitleStyle}>{founder.name}</h3>
+            <p style={mutedTextStyle}>{founder.biography}</p>
+            <Link to="/artist" style={secondaryButtonStyle}>
+              Meet the Artist
+            </Link>
+          </article>
         </div>
       </section>
 
@@ -153,10 +147,10 @@ export default function Home() {
 
       <section id="projects" style={sectionStyle}>
         <p style={eyebrowStyle}>Selected Project</p>
-        <h2 style={sectionTitleStyle}>Threshold</h2>
+        <h2 style={sectionTitleStyle}>{featuredProject.title}</h2>
+        <p style={smallTextStyle}>{featuredProject.location}</p>
         <p style={bodyTextStyle}>
-          A contemporary art and cultural gathering in downtown Gainesville,
-          bringing together original work, local artists, and community.
+          {featuredProject.description}
         </p>
         <Link to="/contact?type=collaboration" style={secondaryButtonStyle}>
           Discuss a Cultural Collaboration
@@ -197,7 +191,7 @@ const heroStyle = {
   margin: "0 auto",
   padding: "84px 24px 72px",
   display: "grid",
-  gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
+  gridTemplateColumns: "repeat(auto-fit, minmax(min(280px, 100%), 1fr))",
   gap: "56px",
   alignItems: "center",
 };
@@ -286,7 +280,7 @@ const heroCardStyle = {
 
 const gridStyle = {
   display: "grid",
-  gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))",
+  gridTemplateColumns: "repeat(auto-fit, minmax(min(260px, 100%), 1fr))",
   gap: "24px",
   marginTop: "34px",
 };

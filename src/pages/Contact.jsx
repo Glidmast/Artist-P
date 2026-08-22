@@ -100,6 +100,7 @@ export default function Contact() {
           name="description"
           content="Contact Artanumis for artwork inquiries, cultural collaborations, and hospitality partnerships."
         />
+        <link rel="canonical" href="https://artanumis.com/contact" />
       </Helmet>
 
       <section className="page-section">
@@ -130,6 +131,7 @@ export default function Contact() {
                 id="name"
                 name="name"
                 type="text"
+                autoComplete="name"
                 required
                 value={formState.name}
                 onChange={handleChange}
@@ -141,6 +143,7 @@ export default function Contact() {
                 id="email"
                 name="email"
                 type="email"
+                autoComplete="email"
                 required
                 value={formState.email}
                 onChange={handleChange}
@@ -153,6 +156,7 @@ export default function Contact() {
                 name="inquiryType"
                 value={formState.inquiryType}
                 onChange={handleChange}
+                required
                 style={fieldStyle}
               >
                 <option value="Artwork inquiry">Artwork inquiry</option>

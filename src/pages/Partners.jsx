@@ -1,5 +1,6 @@
 import { Helmet } from 'react-helmet-async'
 import { Link } from 'react-router-dom'
+import { featuredProject } from '../content/siteContent'
 
 export default function Partners() {
   return (
@@ -10,6 +11,7 @@ export default function Partners() {
           name="description"
           content="Explore curated artwork installations, artist-led events, and cultural programming for hospitality spaces."
         />
+        <link rel="canonical" href="https://artanumis.com/partners" />
       </Helmet>
 
       <section className="page-section">
@@ -27,7 +29,7 @@ export default function Partners() {
           <div
             style={{
               display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(230px, 1fr))',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(min(230px, 100%), 1fr))',
               gap: '1.25rem',
               marginTop: '2rem',
             }}
@@ -57,10 +59,10 @@ export default function Partners() {
 
           <div className="simple-card">
             <p className="eyebrow">Selected Project</p>
-            <h2>Threshold</h2>
+            <h2>{featuredProject.title}</h2>
+            <p className="page-copy">{featuredProject.location}</p>
             <p className="page-copy">
-              A contemporary art and cultural gathering in downtown Gainesville,
-              centered on original work, local artists, and community.
+              {featuredProject.description}
             </p>
             <Link to="/contact?type=hospitality" className="button button-primary">
               Discuss Your Space

@@ -10,6 +10,7 @@ export default function NotFound() {
           name="description"
           content="The requested page could not be found. Return to Artanumis home or explore available content."
         />
+        <meta name="robots" content="noindex, nofollow" />
       </Helmet>
 
       <section className="page-section">

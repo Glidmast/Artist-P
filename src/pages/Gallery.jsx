@@ -1,23 +1,14 @@
 import { Helmet } from 'react-helmet-async'
 import { Link } from 'react-router-dom'
+import { artworks } from '../content/siteContent'
 
 export default function Gallery() {
-  const works = [
-    {
-      title: 'The Observer',
-      medium: 'Acrylic on primed canvas',
-      size: '24 × 30 in',
-    },
-    {
-      title: 'Dance of the Minotaur',
-    },
-  ]
-
   return (
     <>
       <Helmet>
         <title>Gallery | Artanumis</title>
         <meta name="description" content="Explore curated works featured by Artanumis." />
+        <link rel="canonical" href="https://artanumis.com/gallery" />
       </Helmet>
 
       <section className="page-section">
@@ -34,21 +25,22 @@ export default function Gallery() {
           <div
             style={{
               display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(min(260px, 100%), 1fr))',
               gap: '1.25rem',
               marginTop: '2rem',
             }}
           >
-            {works.map((work) => (
+            {artworks.map((work) => (
               <article
                 key={work.title}
                 className="simple-card"
                 style={{ marginTop: 0 }}
               >
                 <h3 style={{ marginBottom: '0.45rem' }}>{work.title}</h3>
-                <p className="page-copy">Pascal Coulibaly</p>
+                <p className="page-copy">{work.artist}</p>
                 {work.medium && <p className="page-copy">{work.medium}</p>}
                 {work.size && <p className="page-copy">{work.size}</p>}
+                <p className="page-copy">{work.description}</p>
                 <Link
                   className="button button-primary"
                   to={`/contact?type=artwork&work=${encodeURIComponent(work.title)}`}

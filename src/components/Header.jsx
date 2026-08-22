@@ -3,7 +3,7 @@ import { NavLink, Link } from 'react-router-dom'
 const navItems = [
   { label: 'Home', path: '/' },
   { label: 'Gallery', path: '/gallery' },
-  { label: 'Artist', path: '/artists' },
+  { label: 'Artist', path: '/artist' },
   { label: 'About', path: '/about' },
   { label: 'Partners', path: '/partners' },
   { label: 'Contact', path: '/contact' },
@@ -12,6 +12,7 @@ const navItems = [
 export default function Header() {
   return (
     <header
+      className="site-header"
       style={{
         padding: '1rem 2rem',
         borderBottom: '1px solid rgba(255,255,255,0.08)',
@@ -24,7 +25,7 @@ export default function Header() {
     >
       <div
         style={{
-          width: 'min(1120px, calc(100% - 2rem))',
+          width: 'min(1120px, 100%)',
           margin: '0 auto',
           display: 'flex',
           justifyContent: 'space-between',
@@ -35,6 +36,7 @@ export default function Header() {
       >
         <Link
           to="/"
+          aria-label="Artanumis home"
           style={{
             display: 'flex',
             flexDirection: 'column',
@@ -60,7 +62,11 @@ export default function Header() {
           </span>
         </Link>
 
-        <nav aria-label="Main navigation" style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
+        <nav
+          className="site-nav"
+          aria-label="Main navigation"
+          style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}
+        >
           {navItems.map((item) => (
             <NavLink
               key={item.path}

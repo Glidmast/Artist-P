@@ -29,8 +29,10 @@ This repository contains the Artanumis website, a React + Vite frontend for cont
 
 - The app uses React Router for client-side routing.
 - Netlify SPA routing is configured in `netlify.toml`.
-- The contact form includes a Netlify Forms declaration and honeypot field.
+- The contact form includes a static Netlify Forms blueprint, honeypot protection, and dedicated artwork, hospitality, and cultural inquiry categories.
 - The privacy notice requires owner approval and attorney review before public launch.
 - No payment integration is enabled.
 - `public/robots.txt` and `public/sitemap.xml` use the production domain `https://artanumis.com`.
 - Enable Netlify form detection and verify a live inquiry before public launch.
+- Netlify runs lint and type checks before building the production bundle.
+- The `/artists` address redirects to the canonical `/artist` page.

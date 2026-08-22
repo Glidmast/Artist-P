@@ -9,6 +9,7 @@ export default function About() {
           name="description"
           content="Learn about Artanumis and its vision for cultural curation and contemporary art."
         />
+        <link rel="canonical" href="https://artanumis.com/about" />
       </Helmet>
 
       <section className="page-section">

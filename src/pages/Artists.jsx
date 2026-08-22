@@ -1,4 +1,6 @@
 import { Helmet } from 'react-helmet-async'
+import { Link } from 'react-router-dom'
+import { founder } from '../content/siteContent'
 
 export default function Artists() {
   return (
@@ -9,6 +11,7 @@ export default function Artists() {
           name="description"
           content="Discover the artistic practice of Artanumis founder Pascal Coulibaly."
         />
+        <link rel="canonical" href="https://artanumis.com/artist" />
       </Helmet>
 
       <section className="page-section">
@@ -24,23 +27,17 @@ export default function Artists() {
           <div
             style={{
               display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(min(260px, 100%), 1fr))',
               gap: '1.25rem',
               marginTop: '2rem',
             }}
           >
             <div className="simple-card" style={{ marginTop: 0 }}>
-              <h3>Pascal Coulibaly</h3>
-              <p className="page-copy">
-                Born in Burkina Faso, Pascal Coulibaly is an artist whose
-                immigrant journey to the United States shapes a practice rooted
-                in identity, memory, and belonging. Returning to Burkina Faso
-                after 13 years renewed his connection to his heritage and
-                sharpened his artistic vision. Working primarily through
-                painting and exploring mixed media, he creates visual stories
-                that bridge cultures and invite reflection on presence,
-                transformation, and human connection.
-              </p>
+              <h2>{founder.name}</h2>
+              <p className="page-copy">{founder.biography}</p>
+              <Link to="/gallery" className="button button-primary">
+                Explore Selected Works
+              </Link>
             </div>
           </div>
         </div>

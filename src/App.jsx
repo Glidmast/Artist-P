@@ -1,4 +1,4 @@
-import { Routes, Route } from "react-router-dom";
+import { Navigate, Routes, Route } from "react-router-dom";
 
 import Header from "./components/Header";
 import Footer from "./components/Footer";
@@ -18,24 +18,29 @@ export default function App() {
       style={{
         minHeight: "100vh",
         background: "#050505",
+        display: "flex",
+        flexDirection: "column",
       }}
     >
       <Header />
 
-      <Routes>
+      <div style={{ flex: '1 0 auto' }}>
+        <Routes>
         {/* Homepage */}
         <Route path="/" element={<Home />} />
 
         {/* Core Pages */}
         <Route path="/gallery" element={<Gallery />} />
-        <Route path="/artists" element={<Artists />} />
+        <Route path="/artist" element={<Artists />} />
+        <Route path="/artists" element={<Navigate to="/artist" replace />} />
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/partners" element={<Partners />} />
         <Route path="/privacy-policy" element={<PrivacyPolicy />} />
 
         <Route path="*" element={<NotFound />} />
-      </Routes>
+        </Routes>
+      </div>
 
       <Footer />
     </div>

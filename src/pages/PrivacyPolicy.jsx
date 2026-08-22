@@ -10,6 +10,7 @@ export default function PrivacyPolicy() {
           name="description"
           content="Learn how Artanumis handles information submitted through its website inquiry form."
         />
+        <link rel="canonical" href="https://artanumis.com/privacy-policy" />
       </Helmet>
 
       <section className="page-section">

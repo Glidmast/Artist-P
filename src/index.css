@@ -56,19 +56,6 @@ textarea:focus-visible {
   margin: 0 auto;
 }
 
-.hero {
-  padding: 5rem 2rem 4rem;
-}
-
-.hero-wrap {
-  width: min(1120px, calc(100% - 2rem));
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
-  gap: 2rem;
-  align-items: center;
-}
-
 .eyebrow {
   text-transform: uppercase;
   letter-spacing: 0.18em;
@@ -91,18 +78,10 @@ h1 {
   margin-bottom: 1.2rem;
 }
 
-.hero-text,
 .page-copy {
   color: var(--muted);
   max-width: 680px;
   font-size: 1.05rem;
-}
-
-.hero-actions {
-  display: flex;
-  gap: 1rem;
-  flex-wrap: wrap;
-  margin-top: 1.8rem;
 }
 
 .button {
@@ -132,20 +111,53 @@ h1 {
   color: var(--text);
 }
 
-.hero-panel {
-  padding: 1.2rem;
-  min-height: 440px;
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid var(--line);
-  border-radius: 24px;
-}
-
 .simple-card {
   margin-top: 2rem;
   background: rgba(255, 255, 255, 0.03);
   border: 1px solid var(--line);
   border-radius: 24px;
   padding: 1.25rem;
+}
+
+.footer {
+  width: 100%;
+  margin-top: 3rem;
+  padding: 2.5rem 2rem;
+  border-top: 1px solid var(--line);
+  background: rgba(14, 13, 12, 0.72);
+}
+
+.footer-content {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.footer-brand {
+  color: var(--gold-soft);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.35rem;
+}
+
+.footer-note,
+.footer-email,
+.footer-nav {
+  color: var(--muted);
+}
+
+.footer-note {
+  margin-bottom: 0.6rem;
+}
+
+.footer-nav {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
 }
 
 @media (max-width: 900px) {
@@ -157,16 +169,22 @@ h1 {
     width: 100%;
   }
 
-  .hero-wrap {
-    grid-template-columns: 1fr;
+  .footer {
+    padding: 2rem 1rem;
+  }
+}
+
+@media (max-width: 560px) {
+  .site-header {
+    position: static !important;
   }
 
-  .hero {
-    padding-top: 3rem;
+  .site-nav {
+    gap: 0.75rem !important;
   }
 
-  .hero-panel {
-    min-height: 300px;
+  .footer-content {
+    align-items: flex-start;
+    gap: 1.25rem;
   }
-
 }
