@@ -1,6 +1,6 @@
 import { Helmet } from 'react-helmet-async'
 import { Link } from 'react-router-dom'
-import { founder } from '../content/siteContent'
+import { founder, featuredProject } from '../content/siteContent'
 
 export default function Artists() {
   return (
@@ -20,17 +20,17 @@ export default function Artists() {
           <h1 style={{ fontSize: 'clamp(2.2rem, 5vw, 4rem)', marginBottom: '1rem' }}>
             The founding artist
           </h1>
-          <p className="page-copy">A first-person introduction from the founder of Artanumis.</p>
-
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(min(260px, 100%), 1fr))',
-              gap: '1.25rem',
-              marginTop: '2rem',
-            }}
-          >
-            <div className="simple-card" style={{ marginTop: 0 }}>
+          <div className="founder-layout">
+            <div className="founder-image-wrap">
+              <div className="image-frame founder-image">
+                <img
+                  src={featuredProject.images[4].src}
+                  alt={featuredProject.images[4].alt}
+                />
+              </div>
+              <p className="image-credit">Photography: {featuredProject.photoCredit}</p>
+            </div>
+            <div className="founder-story">
               <h2>{founder.name}</h2>
               {founder.voice.map((paragraph) => (
                 <p key={paragraph} className="page-copy">{paragraph}</p>

@@ -1,327 +1,112 @@
 import { Helmet } from 'react-helmet-async'
 import { Link } from 'react-router-dom'
-import { artworks, featuredProject, founder } from '../content/siteContent'
+import { artworks, artworkSeries, featuredProject, founder } from '../content/siteContent'
 
 export default function Home() {
+  const featuredArtwork = artworks[4]
+
   return (
-    <main
-      style={{
-        minHeight: '100vh',
-        background:
-          'radial-gradient(circle at top left, rgba(212,175,55,0.12), transparent 36%), #080808',
-        color: '#f7f1e5',
-        fontFamily: 'Inter, system-ui, sans-serif',
-      }}
-    >
+    <main>
       <Helmet>
-        <title>Artanumis | Where culture meets curation</title>
+        <title>Artanumis | Art, culture, and hospitality</title>
         <meta
           name="description"
-          content="Discover original artwork, curated exhibitions, and cultural programming for collectors and hospitality spaces."
+          content="Original artwork, artist-led cultural experiences, and thoughtful hospitality partnerships in Gainesville, Florida."
         />
         <link rel="canonical" href="https://artanumis.com/" />
         <script type="application/ld+json">
-          {`{
-            "@context": "https://schema.org",
-            "@graph": [
-              {
-                "@type": "WebSite",
-                "name": "Artanumis",
-                "url": "https://artanumis.com",
-                "description": "Original artwork, curated exhibitions, and cultural programming for collectors and hospitality spaces."
-              },
-              {
-                "@type": "Organization",
-                "name": "Artanumis",
-                "url": "https://artanumis.com",
-                "email": "reachartanumis@outlook.com",
-                "founder": {
-                  "@type": "Person",
-                  "name": "San Franck Pascal Coulibaly"
-                }
-              }
-            ]
-          }`}
+          {JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'Organization',
+            name: 'Artanumis',
+            url: 'https://artanumis.com',
+            email: 'reachartanumis@outlook.com',
+            founder: { '@type': 'Person', name: founder.name },
+          })}
         </script>
       </Helmet>
 
-      <section style={heroStyle}>
-        <div>
-          <p style={eyebrowStyle}>Artanumis</p>
-          <h1 style={heroTitleStyle}>Where culture meets curation.</h1>
-          <p style={bodyTextStyle}>
-            Original artwork, curated exhibitions, and cultural experiences for
-            collectors, hospitality spaces, and communities.
+      <section className="hero page-wrap">
+        <div className="hero-copy">
+          <p className="eyebrow">Artist-led cultural production · Gainesville, Florida</p>
+          <h1>Art gives a place its presence.</h1>
+          <p className="page-copy hero-description">
+            Original artwork, considered exhibitions, and cultural experiences
+            connecting artists, collectors, and hospitality spaces.
           </p>
-
-          <div style={{ display: 'flex', gap: '14px', flexWrap: 'wrap' }}>
-            <Link to="/gallery" style={primaryButtonStyle}>Explore Artwork</Link>
-            <Link to="/partners" style={secondaryButtonStyle}>Hospitality Partnerships</Link>
+          <div className="button-group">
+            <Link to="/gallery" className="button button-primary">Explore the Work</Link>
+            <Link to="/partners" className="button button-secondary">Partner With Us</Link>
           </div>
         </div>
-
-        <div style={heroCardStyle}>
-          <p style={eyebrowStyle}>Art for the spaces people remember</p>
-          <h2 style={cardTitleStyle}>Original work. Thoughtful placement.</h2>
-          <p style={mutedTextStyle}>
-            From collector inquiries to artist-led gatherings, each experience
-            begins with the work, the people, and the place.
-          </p>
-        </div>
+        <figure className="hero-artwork image-frame">
+          <img src={featuredArtwork.image} alt={featuredArtwork.imageAlt} fetchPriority="high" />
+          <figcaption>{artworkSeries.title} · {founder.name}</figcaption>
+        </figure>
       </section>
 
-      <section id="gallery" style={sectionStyle}>
-        <p style={eyebrowStyle}>Gallery</p>
-        <h2 style={sectionTitleStyle}>Featured Works</h2>
-        <p style={bodyTextStyle}>
-          Original works by Pascal Coulibaly, with direct access to the artist.
-        </p>
-
-        <div style={gridStyle}>
-          {artworks.map((work) => (
-            <article key={work.title} style={artCardStyle}>
-              <h3 style={itemTitleStyle}>{work.title}</h3>
-              <p style={mutedTextStyle}>{work.artist}</p>
-              {work.medium && <p style={smallTextStyle}>{work.medium}</p>}
-              {work.size && <p style={smallTextStyle}>{work.size}</p>}
-
-              <div style={chalkBoxStyle}>
-                <strong>About the work</strong>
-                <p style={smallTextStyle}>{work.description}</p>
-              </div>
-
-              <Link
-                to={`/contact?type=artwork&work=${encodeURIComponent(work.title)}`}
-                style={primaryButtonStyle}
-              >
-                Inquire About This Work
+      <section className="page-section section-divider">
+        <div className="page-wrap">
+          <div className="section-heading">
+            <div>
+              <p className="eyebrow">Selected artwork</p>
+              <h2>{artworkSeries.title}</h2>
+              <p className="page-copy">{artworkSeries.description}</p>
+            </div>
+            <Link to="/gallery" className="text-link">View the complete series →</Link>
+          </div>
+          <div className="art-grid art-grid-preview">
+            {artworks.slice(0, 3).map((work) => (
+              <Link className="art-preview" key={work.title} to="/gallery">
+                <div className="art-image image-frame">
+                  <img src={work.image} alt={work.imageAlt} loading="lazy" />
+                </div>
+                <span>{work.title}</span>
               </Link>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section id="artists" style={sectionStyle}>
-        <p style={eyebrowStyle}>Artist</p>
-        <h2 style={sectionTitleStyle}>Founding Voice</h2>
-
-        <div style={gridStyle}>
-          <article style={artistCardStyle}>
-            <p style={eyebrowStyle}>{founder.role}</p>
-            <h3 style={itemTitleStyle}>{founder.name}</h3>
-            {founder.voice.map((paragraph) => (
-              <p key={paragraph} style={mutedTextStyle}>{paragraph}</p>
             ))}
-            <Link to="/artist" style={secondaryButtonStyle}>
-              Read the Founder’s Voice
-            </Link>
-          </article>
+          </div>
         </div>
       </section>
 
-      <section id="collectors" style={sectionStyle}>
-        <div style={wideCardStyle}>
-          <p style={eyebrowStyle}>For Collectors</p>
-          <h2 style={sectionTitleStyle}>Discover original work with a direct connection to the artist.</h2>
-          <p style={bodyTextStyle}>
-            Learn the story behind each work, review its confirmed details,
-            and begin a personal conversation about acquisition.
-          </p>
-          <Link to="/contact?type=artwork" style={primaryButtonStyle}>
-            Discuss an Artwork
-          </Link>
+      <section className="page-section section-divider">
+        <div className="page-wrap case-study-preview">
+          <div className="image-frame case-study-image">
+            <img
+              src={featuredProject.images[1].src}
+              alt={featuredProject.images[1].alt}
+              loading="lazy"
+            />
+          </div>
+          <div>
+            <p className="eyebrow">Documented experience · {featuredProject.date}</p>
+            <h2>{featuredProject.title}</h2>
+            <p className="page-copy">{featuredProject.description}</p>
+            <p className="page-copy">{featuredProject.venue}</p>
+            <Link to="/events" className="button button-secondary">Explore Events</Link>
+            <p className="image-credit">Photography: {featuredProject.photoCredit}</p>
+          </div>
         </div>
       </section>
 
-      <section id="hospitality" style={sectionStyle}>
-        <div style={wideCardStyle}>
-          <p style={eyebrowStyle}>For Hospitality Partners</p>
-          <h2 style={sectionTitleStyle}>Bring local art into guest-facing spaces.</h2>
-          <p style={bodyTextStyle}>
-            Curated artwork installations, artist-led events, and cultural
-            programming shaped around the character of each setting.
-          </p>
-          <Link to="/partners" style={primaryButtonStyle}>
-            Explore Partnership Opportunities
-          </Link>
-        </div>
-      </section>
-
-      <section id="projects" style={sectionStyle}>
-        <p style={eyebrowStyle}>{featuredProject.status}</p>
-        <h2 style={sectionTitleStyle}>{featuredProject.title}</h2>
-        <p style={smallTextStyle}>
-          {featuredProject.date} · {featuredProject.location}
-        </p>
-        <p style={bodyTextStyle}>
-          {featuredProject.description}
-        </p>
-        <p style={bodyTextStyle}>{featuredProject.outcome}</p>
-        <Link to="/contact?type=collaboration" style={secondaryButtonStyle}>
-          Discuss a Cultural Collaboration
-        </Link>
-      </section>
-
-      <section id="contact" style={sectionStyle}>
-        <div style={wideCardStyle}>
-          <p style={eyebrowStyle}>Contact</p>
-          <h2 style={sectionTitleStyle}>Start the conversation.</h2>
-          <p style={bodyTextStyle}>
-            Whether you are considering an artwork, a hospitality partnership,
-            or a cultural collaboration, begin with a direct inquiry.
-          </p>
-
-          <Link
-            to="/contact"
-            style={primaryButtonStyle}
-          >
-            Contact Artanumis
-          </Link>
+      <section className="page-section section-divider">
+        <div className="page-wrap split-content">
+          <div>
+            <p className="eyebrow">For hospitality partners</p>
+            <h2>Make your space part of the cultural conversation.</h2>
+            <p className="page-copy">
+              Curated art, artist-led gatherings, and guest experiences developed
+              around your setting and the community it serves.
+            </p>
+            <Link to="/partners" className="button button-primary">Discuss Your Space</Link>
+          </div>
+          <div className="founder-excerpt">
+            <p className="eyebrow">The founder’s voice</p>
+            <h3>{founder.name}</h3>
+            <p className="page-copy">{founder.voice[0]}</p>
+            <Link to="/artist" className="text-link">Meet the founder →</Link>
+          </div>
         </div>
       </section>
     </main>
-  );
+  )
 }
-
-const eyebrowStyle = {
-  color: "#d4af37",
-  textTransform: "uppercase",
-  letterSpacing: "0.16em",
-  fontSize: "12px",
-  marginBottom: "14px",
-};
-
-const heroStyle = {
-  maxWidth: "1180px",
-  margin: "0 auto",
-  padding: "84px 24px 72px",
-  display: "grid",
-  gridTemplateColumns: "repeat(auto-fit, minmax(min(280px, 100%), 1fr))",
-  gap: "56px",
-  alignItems: "center",
-};
-
-const heroTitleStyle = {
-  fontSize: "clamp(48px, 8vw, 96px)",
-  lineHeight: "0.95",
-  letterSpacing: "-0.06em",
-  margin: "0 0 28px",
-};
-
-const sectionStyle = {
-  maxWidth: "1180px",
-  margin: "0 auto",
-  padding: "72px 24px",
-};
-
-const sectionTitleStyle = {
-  fontSize: "clamp(34px, 5vw, 64px)",
-  lineHeight: "1",
-  letterSpacing: "-0.05em",
-  margin: "0 0 22px",
-};
-
-const cardTitleStyle = {
-  fontSize: "clamp(30px, 5vw, 56px)",
-  lineHeight: "1",
-  letterSpacing: "-0.04em",
-  margin: "0 0 28px",
-};
-
-const bodyTextStyle = {
-  maxWidth: "720px",
-  color: "rgba(247,241,229,0.76)",
-  fontSize: "18px",
-  lineHeight: "1.7",
-  marginBottom: "32px",
-};
-
-const mutedTextStyle = {
-  color: "rgba(247,241,229,0.7)",
-  fontSize: "16px",
-  lineHeight: "1.7",
-};
-
-const smallTextStyle = {
-  color: "rgba(247,241,229,0.62)",
-  fontSize: "14px",
-  lineHeight: "1.6",
-};
-
-const primaryButtonStyle = {
-  display: "inline-block",
-  color: "#080808",
-  background: "#f7f1e5",
-  textDecoration: "none",
-  padding: "13px 20px",
-  borderRadius: "999px",
-  fontWeight: 700,
-  marginTop: "14px",
-};
-
-const secondaryButtonStyle = {
-  display: "inline-block",
-  color: "#f7f1e5",
-  border: "1px solid rgba(247,241,229,0.28)",
-  textDecoration: "none",
-  padding: "13px 20px",
-  borderRadius: "999px",
-  fontWeight: 700,
-};
-
-/** @type {import('react').CSSProperties} */
-const heroCardStyle = {
-  borderRadius: "36px",
-  minHeight: "430px",
-  border: "1px solid rgba(247,241,229,0.14)",
-  background:
-    "linear-gradient(145deg, rgba(247,241,229,0.08), rgba(212,175,55,0.06)), #111",
-  boxShadow: "0 40px 120px rgba(0,0,0,0.55)",
-  padding: "32px",
-  display: "flex",
-  flexDirection: "column",
-  justifyContent: "space-between",
-};
-
-const gridStyle = {
-  display: "grid",
-  gridTemplateColumns: "repeat(auto-fit, minmax(min(260px, 100%), 1fr))",
-  gap: "24px",
-  marginTop: "34px",
-};
-
-const artCardStyle = {
-  border: "1px solid rgba(247,241,229,0.12)",
-  borderRadius: "28px",
-  padding: "22px",
-  background: "rgba(255,255,255,0.045)",
-};
-
-const artistCardStyle = {
-  border: "1px solid rgba(247,241,229,0.12)",
-  borderRadius: "28px",
-  padding: "28px",
-  background: "rgba(255,255,255,0.045)",
-};
-
-const itemTitleStyle = {
-  fontSize: "24px",
-  margin: "0 0 8px",
-};
-
-const chalkBoxStyle = {
-  marginTop: "18px",
-  padding: "16px",
-  borderRadius: "18px",
-  background: "rgba(212,175,55,0.08)",
-  border: "1px solid rgba(212,175,55,0.18)",
-};
-
-const wideCardStyle = {
-  border: "1px solid rgba(247,241,229,0.12)",
-  borderRadius: "32px",
-  padding: "40px",
-  background:
-    "linear-gradient(135deg, rgba(255,255,255,0.07), rgba(212,175,55,0.04))",
-  boxShadow: "0 30px 80px rgba(0,0,0,0.32)",
-};

@@ -1,54 +1,56 @@
 import { Helmet } from 'react-helmet-async'
 import { Link } from 'react-router-dom'
-import { artworks, founder } from '../content/siteContent'
+import { artworks, artworkSeries, founder } from '../content/siteContent'
 
 export default function Gallery() {
   return (
     <>
       <Helmet>
-        <title>Gallery | Artanumis</title>
-        <meta name="description" content="Explore curated works featured by Artanumis." />
+        <title>{artworkSeries.title} | Artwork by {founder.name} | Artanumis</title>
+        <meta
+          name="description"
+          content="Discover Absolute Boredom, an original edited-photography series by artist San Franck Pascal Coulibaly."
+        />
         <link rel="canonical" href="https://artanumis.com/gallery" />
       </Helmet>
 
       <section className="page-section">
         <div className="page-wrap">
-          <p className="eyebrow">Gallery</p>
-          <h1 style={{ fontSize: 'clamp(2.2rem, 5vw, 4rem)', marginBottom: '1rem' }}>
-            Selected works
-          </h1>
-          <p className="page-copy">
-            Original works by {founder.name}. Inquire directly about artwork
-            details and availability.
-          </p>
+          <p className="eyebrow">Selected artwork · {artworkSeries.year}</p>
+          <h1>{artworkSeries.title}</h1>
+          <p className="page-copy gallery-intro">{artworkSeries.description}</p>
+          <p className="series-details">{founder.name} · {artworkSeries.medium}</p>
 
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(min(260px, 100%), 1fr))',
-              gap: '1.25rem',
-              marginTop: '2rem',
-            }}
-          >
+          <div className="art-grid gallery-grid">
             {artworks.map((work) => (
-              <article
-                key={work.title}
-                className="simple-card"
-                style={{ marginTop: 0 }}
-              >
-                <h3 style={{ marginBottom: '0.45rem' }}>{work.title}</h3>
-                <p className="page-copy">{work.artist}</p>
-                {work.medium && <p className="page-copy">{work.medium}</p>}
-                {work.size && <p className="page-copy">{work.size}</p>}
-                <p className="page-copy">{work.description}</p>
-                <Link
-                  className="button button-primary"
-                  to={`/contact?type=artwork&work=${encodeURIComponent(work.title)}`}
-                >
-                  Inquire About This Work
-                </Link>
+              <article className="art-card" key={work.title}>
+                <div className="art-image image-frame">
+                  <img src={work.image} alt={work.imageAlt} loading="lazy" />
+                </div>
+                <div className="art-card-details">
+                  <div>
+                    <h2>{work.title}</h2>
+                    <p>{work.medium} · {work.year}</p>
+                  </div>
+                  <Link
+                    className="text-link"
+                    to={`/contact?type=artwork&work=${encodeURIComponent(`${work.series} — ${work.title}`)}`}
+                  >
+                    Inquire →
+                  </Link>
+                </div>
               </article>
             ))}
+          </div>
+
+          <div className="gallery-contact">
+            <h2>Interested in a work?</h2>
+            <p className="page-copy">
+              Contact the artist directly to discuss availability and presentation.
+            </p>
+            <Link to="/contact?type=artwork" className="button button-primary">
+              Start an Artwork Inquiry
+            </Link>
           </div>
         </div>
       </section>

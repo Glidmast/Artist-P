@@ -1,11 +1,10 @@
 import { NavLink, Link } from 'react-router-dom'
 
 const navItems = [
-  { label: 'Home', path: '/' },
   { label: 'Gallery', path: '/gallery' },
-  { label: 'Artist', path: '/artist' },
-  { label: 'About', path: '/about' },
-  { label: 'Partners', path: '/partners' },
+  { label: 'Events', path: '/events' },
+  { label: 'Partnerships', path: '/partners' },
+  { label: 'Founder', path: '/artist' },
   { label: 'Contact', path: '/contact' },
 ]
 

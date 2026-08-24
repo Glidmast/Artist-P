@@ -15,7 +15,7 @@ export default function Partners() {
       </Helmet>
 
       <section className="page-section">
-        <div className="page-wrap" style={{ maxWidth: '840px' }}>
+        <div className="page-wrap">
           <p className="eyebrow">Hospitality & Cultural Partnerships</p>
           <h1 style={{ fontSize: 'clamp(2.2rem, 5vw, 4rem)', marginBottom: '1rem' }}>
             Art experiences shaped around your space
@@ -57,20 +57,30 @@ export default function Partners() {
             </article>
           </div>
 
-          <div className="simple-card">
-            <p className="eyebrow">{featuredProject.status}</p>
-            <h2>{featuredProject.title}</h2>
-            <p className="page-copy">
-              {featuredProject.date} · {featuredProject.location}
-            </p>
-            <p className="page-copy">
-              {featuredProject.description}
-            </p>
-            <h3>Hospitality outcome</h3>
-            <p className="page-copy">{featuredProject.outcome}</p>
-            <Link to="/contact?type=hospitality" className="button button-primary">
-              Discuss Your Space
-            </Link>
+          <div className="partner-case-study">
+            <div className="image-frame partner-case-image">
+              <img
+                src={featuredProject.images[2].src}
+                alt={featuredProject.images[2].alt}
+                loading="lazy"
+              />
+            </div>
+            <div>
+              <p className="eyebrow">Documented experience · {featuredProject.date}</p>
+              <h2>{featuredProject.title}</h2>
+              <p className="page-copy">{featuredProject.venue}</p>
+              <p className="page-copy">{featuredProject.description}</p>
+              <p className="page-copy">{featuredProject.outcome}</p>
+              <div className="button-group">
+                <Link to="/contact?type=hospitality" className="button button-primary">
+                  Discuss Your Space
+                </Link>
+                <Link to="/events" className="button button-secondary">
+                  View Threshold
+                </Link>
+              </div>
+              <p className="image-credit">Photography: {featuredProject.photoCredit}</p>
+            </div>
           </div>
         </div>
       </section>

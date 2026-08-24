@@ -6,10 +6,10 @@ import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import Gallery from "./pages/Gallery";
 import Artists from "./pages/Artists";
-import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Partners from "./pages/Partners";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
+import Events from "./pages/Events";
 import NotFound from "./pages/NotFound";
 
 export default function App() {
@@ -26,16 +26,15 @@ export default function App() {
 
       <div style={{ flex: '1 0 auto' }}>
         <Routes>
-        {/* Homepage */}
         <Route path="/" element={<Home />} />
-
-        {/* Core Pages */}
         <Route path="/gallery" element={<Gallery />} />
         <Route path="/artist" element={<Artists />} />
         <Route path="/artists" element={<Navigate to="/artist" replace />} />
-        <Route path="/about" element={<About />} />
+        <Route path="/about" element={<Navigate to="/artist" replace />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/partners" element={<Partners />} />
+        <Route path="/events" element={<Events />} />
+        <Route path="/threshold" element={<Navigate to="/events" replace />} />
         <Route path="/privacy-policy" element={<PrivacyPolicy />} />
 
         <Route path="*" element={<NotFound />} />

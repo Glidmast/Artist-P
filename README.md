@@ -17,6 +17,8 @@ This repository contains the Artanumis website, a React + Vite frontend for cont
 - `src/pages/` — Route pages rendered by React Router.
 - `src/components/` — Reusable UI components.
 - `public/` — Static assets served by Vite.
+- `public/images/artworks/` — Original artwork photography displayed in the gallery.
+- `public/images/threshold/` — Threshold event photographs, credited to Friends of Artanumis.
 - `netlify.toml` — Netlify build settings and SPA redirect rules.
 
 ## Deployment files
@@ -36,3 +38,6 @@ This repository contains the Artanumis website, a React + Vite frontend for cont
 - Enable Netlify form detection and verify a live inquiry before public launch.
 - Netlify runs lint and type checks before building the production bundle.
 - The `/artists` address redirects to the canonical `/artist` page.
+- The previous `/about` address redirects to the founder page.
+- The previous `/threshold` address redirects to the public Events page.
+- Artwork and Threshold image details are maintained in `src/content/siteContent.js`.
