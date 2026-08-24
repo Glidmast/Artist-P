@@ -58,12 +58,16 @@ export default function Partners() {
           </div>
 
           <div className="simple-card">
-            <p className="eyebrow">Selected Project</p>
+            <p className="eyebrow">{featuredProject.status}</p>
             <h2>{featuredProject.title}</h2>
-            <p className="page-copy">{featuredProject.location}</p>
+            <p className="page-copy">
+              {featuredProject.date} · {featuredProject.location}
+            </p>
             <p className="page-copy">
               {featuredProject.description}
             </p>
+            <h3>Hospitality outcome</h3>
+            <p className="page-copy">{featuredProject.outcome}</p>
             <Link to="/contact?type=hospitality" className="button button-primary">
               Discuss Your Space
             </Link>

@@ -1,6 +1,6 @@
 import { Helmet } from 'react-helmet-async'
 import { Link } from 'react-router-dom'
-import { artworks } from '../content/siteContent'
+import { artworks, founder } from '../content/siteContent'
 
 export default function Gallery() {
   return (
@@ -18,7 +18,7 @@ export default function Gallery() {
             Selected works
           </h1>
           <p className="page-copy">
-            Original works by Pascal Coulibaly. Inquire directly about artwork
+            Original works by {founder.name}. Inquire directly about artwork
             details and availability.
           </p>
 

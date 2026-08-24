@@ -9,7 +9,7 @@ export default function Artists() {
         <title>Artist | Artanumis</title>
         <meta
           name="description"
-          content="Discover the artistic practice of Artanumis founder Pascal Coulibaly."
+          content="Read the Founder’s Voice and discover the artistic practice of San Franck Pascal Coulibaly."
         />
         <link rel="canonical" href="https://artanumis.com/artist" />
       </Helmet>
@@ -20,9 +20,7 @@ export default function Artists() {
           <h1 style={{ fontSize: 'clamp(2.2rem, 5vw, 4rem)', marginBottom: '1rem' }}>
             The founding artist
           </h1>
-          <p className="page-copy">
-            Meet the founding artist behind Artanumis.
-          </p>
+          <p className="page-copy">A first-person introduction from the founder of Artanumis.</p>
 
           <div
             style={{
@@ -34,7 +32,9 @@ export default function Artists() {
           >
             <div className="simple-card" style={{ marginTop: 0 }}>
               <h2>{founder.name}</h2>
-              <p className="page-copy">{founder.biography}</p>
+              {founder.voice.map((paragraph) => (
+                <p key={paragraph} className="page-copy">{paragraph}</p>
+              ))}
               <Link to="/gallery" className="button button-primary">
                 Explore Selected Works
               </Link>

@@ -37,7 +37,7 @@ export default function Home() {
                 "email": "reachartanumis@outlook.com",
                 "founder": {
                   "@type": "Person",
-                  "name": "Pascal Coulibaly"
+                  "name": "San Franck Pascal Coulibaly"
                 }
               }
             ]
@@ -109,9 +109,11 @@ export default function Home() {
           <article style={artistCardStyle}>
             <p style={eyebrowStyle}>{founder.role}</p>
             <h3 style={itemTitleStyle}>{founder.name}</h3>
-            <p style={mutedTextStyle}>{founder.biography}</p>
+            {founder.voice.map((paragraph) => (
+              <p key={paragraph} style={mutedTextStyle}>{paragraph}</p>
+            ))}
             <Link to="/artist" style={secondaryButtonStyle}>
-              Meet the Artist
+              Read the Founder’s Voice
             </Link>
           </article>
         </div>
@@ -146,12 +148,15 @@ export default function Home() {
       </section>
 
       <section id="projects" style={sectionStyle}>
-        <p style={eyebrowStyle}>Selected Project</p>
+        <p style={eyebrowStyle}>{featuredProject.status}</p>
         <h2 style={sectionTitleStyle}>{featuredProject.title}</h2>
-        <p style={smallTextStyle}>{featuredProject.location}</p>
+        <p style={smallTextStyle}>
+          {featuredProject.date} · {featuredProject.location}
+        </p>
         <p style={bodyTextStyle}>
           {featuredProject.description}
         </p>
+        <p style={bodyTextStyle}>{featuredProject.outcome}</p>
         <Link to="/contact?type=collaboration" style={secondaryButtonStyle}>
           Discuss a Cultural Collaboration
         </Link>
